@@ -25,4 +25,4 @@
                                                      =3.825kg-cm
 ### The motor to be used is with 30 rpm.
 # circuit 
-
+![](https://github.com/Shafeen1905/virtual-implementation/blob/master/circuit2.png?raw=true)
