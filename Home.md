@@ -29,3 +29,4 @@
 # reference for the project
 this link is complete detail how the robot is going to work
 [https://create.arduino.cc/projecthub/mjrobot/local-and-remote-programmable-robotic-arm-f6ba98](https://create.arduino.cc/projecthub/mjrobot/local-and-remote-programmable-robotic-arm-f6ba98)
+The images of the 3D model of the robotic arm is shared as follows:
