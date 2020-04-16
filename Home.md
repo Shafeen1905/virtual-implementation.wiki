@@ -24,3 +24,5 @@
                                                       =2.55*1.53
                                                      =3.825kg-cm
 ### The motor to be used is with 30 rpm.
+# circuit 
+
