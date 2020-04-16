@@ -26,3 +26,6 @@
 ### The motor to be used is with 30 rpm.
 # circuit 
 ![](https://github.com/Shafeen1905/virtual-implementation/blob/master/circuit2.png?raw=true)
+# reference for the project
+this link is complete detail how the robot is going to work
+[https://create.arduino.cc/projecthub/mjrobot/local-and-remote-programmable-robotic-arm-f6ba98](https://create.arduino.cc/projecthub/mjrobot/local-and-remote-programmable-robotic-arm-f6ba98)
